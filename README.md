@@ -1,7 +1,3 @@
-> [!NOTE]
-> **已迁移 · Moved:** 本仓库已合并到 [`video-game-research/fatalframe1-save-converter`](https://github.com/760194962/video-game-research/tree/main/fatalframe1-save-converter)（含完整提交历史），之后的更新都在那里进行；本仓库已归档，Releases 仍可在此下载。
-> This repository has been merged into [`video-game-research/fatalframe1-save-converter`](https://github.com/760194962/video-game-research/tree/main/fatalframe1-save-converter) with its full history. Further updates happen there; this repository is archived, and its Releases remain available here.
-
 # FatalFrame1 Save Converter
 
 **零 ~zero~ / Fatal Frame**（原版 Xbox，TitleID `54430004`）日版 ⇄ 美版存档互转。
